@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/popupViewProfile"
+        android:title="View Profile" />
+
+    <item
+        android:id="@+id/popupSendRequest"
+        android:title="Send Request" />
+
+    <item
+        android:id="@+id/popupRemoveStudent"
+        android:title="Remove Student" />
+
+</menu>

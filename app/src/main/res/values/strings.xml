@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">SkillSwap Exchange</string>
+    <string name="app_tagline">Learn Together. Grow Together.</string>
+
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="logout">Logout</string>
+
+    <string name="email">Email Address</string>
+    <string name="password">Password</string>
+    <string name="confirm_password">Confirm Password</string>
+    <string name="full_name">Full Name</string>
+
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="welcome">Welcome to SkillSwap!</string>
+
+    <string name="dashboard">Dashboard</string>
+    <string name="profile">My Profile</string>
+    <string name="explore_skills">Explore Skills</string>
+    <string name="teach_skill">Teach a Skill</string>
+    <string name="find_partner">Find Learning Partners</string>
+    <string name="my_exchanges">My Exchanges</string>
+
+    <string name="reset_password">Reset Password</string>
+    <string name="send_recovery">Send Recovery Link</string>
+
+    <string name="empty_name">Please enter your name</string>
+    <string name="empty_email">Please enter your email</string>
+    <string name="invalid_email">Please enter a valid email</string>
+    <string name="empty_password">Please enter your password</string>
+    <string name="password_mismatch">Passwords do not match</string>
+
+</resources>
